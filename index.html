@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid 1</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: serif;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+       
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); 
+            grid-template-rows: repeat(3, 120px); 
+            gap: 10px;                            
+            background-color: #ffffff;
+            border: 1px solid #777;               
+            padding: 10px;
+            max-width: 800px;
+            width: 100%;
+        }
+
+        
+        .grid-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: normal;
+        }
+
+        
+        .green { background-color: #008000; }
+        .red   { background-color: #ff0000; }
+        .orange{ background-color: #ffa500; }
+
+       
+        .uno {
+            grid-column: 1;
+            grid-row: 1 / span 3; 
+        }
+
+        .dos {
+            grid-column: 2 / span 2; 
+            grid-row: 1;
+        }
+
+        .tres {
+            grid-column: 4;
+            grid-row: 1;
+        }
+
+        .cuatro {
+            grid-column: 4;
+            grid-row: 2 / span 2; 
+        }
+
+        .cinco {
+            grid-column: 2;
+            grid-row: 2;
+        }
+
+        .seis {
+            grid-column: 3;
+            grid-row: 3;
+        }
+
+        .siete {
+            grid-column: 3;
+            grid-row: 2;
+        }
+
+        .ocho {
+            grid-column: 2;
+            grid-row: 3;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Grid 1</h2>
+
+    <div class="grid-container">
+        <div class="grid-item green uno">Uno</div>
+        <div class="grid-item green dos">Dos</div>
+        <div class="grid-item red tres">Tres</div>
+        <div class="grid-item green cuatro">Cuatro</div>
+        <div class="grid-item orange cinco">Cinco</div>
+        <div class="grid-item red siete">Siete</div>
+        <div class="grid-item red ocho">Ocho</div>
+        <div class="grid-item orange seis">Seis</div>
+    </div>
+
+</body>
+</html>
